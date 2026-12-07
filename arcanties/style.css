@@ -1,0 +1,51 @@
+@font-face {
+  font-family: "StarlightRune";
+  src: url("StarlightRune-Personal Use.ttf");
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #060604;
+    color: #FFF;
+    font-family: "StarlightRune", Times, serif;
+}
+
+.hero {
+    margin-top: 10px;
+    max-width: 100%;
+    height: 118vh;
+    background-image: url("idk man.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+    margin-top: 0px;
+    padding: 200px 500px;
+    color: rgb(255, 255, 255);
+    text-shadow:
+    0px 0px 5px rgb(255, 255, 255, 0.9),
+    4px 2px 10px rgb(0, 0, 0, 0.9);
+    font-size: 100px;
+}
+
+.soft-glow {
+  color: #FFFFFF;
+  text-shadow: 0 0 15px #00E5FF;
+}
+
+.neon-glow {
+  color: #FFFFFF;
+  text-shadow:
+    0 0 7px #FFFFFF,
+    0 0 15px #00E5FF,
+    0 0 30px #00E5FF,
+    0 0 50px #0088FF;
+}
+
+.tranh{
+    margin-top: 50px;
+    
+}
